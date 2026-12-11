@@ -1,0 +1,11 @@
+{
+  "_note": "Remote tuning for Lantern Siege (iOS). Upload next to index.html in hamzaoub/lantern-siege-privacy. Players get it on their NEXT launch. Only the keys listed in lantern-siege-ios/README.md work; a value out of range is ignored. Delete a key to go back to the built-in value.",
+  "cfg": {
+    "energyMax": 5,
+    "energyMin": 20,
+    "energyFree": 10,
+    "energyPrice": 60,
+    "giftHours": 5
+  },
+  "prices": {}
+}
